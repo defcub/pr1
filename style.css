@@ -1,0 +1,164 @@
+/* Базові налаштування */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Щоб відступи не збільшували розмір елементів */
+}
+
+body {
+    background-color: #d1d1d1; /* Темно-сірий фон навколо "аркуша" */
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #333;
+}
+
+/* Аркуш резюме */
+main.page-container {
+    display: flex;
+    max-width: 980px;
+    margin: 40px auto;
+    background-color: white;
+    /* Текстура паперу накладається на білий фон */
+    background-image: url(imgs/white-paper-texture.jpg);
+    background-blend-mode: multiply; /* змішування текстури з фоном */
+    
+    border: 10px solid rgb(108, 108, 109); /* рамка */
+    min-height: 1100px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* Ліва панель  */
+aside.left-side {
+    width: 30%;
+    /* Колір з прозорістю, щоб було видно текстуру паперу під ним */
+    background-color: rgba(230, 230, 230, 1);
+    color: #555;
+    padding: 50px 20px;
+    border-right: 1px solid #ddd;
+}
+
+/* Фото профілю */
+.avatar {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 5px solid white;
+    display: block;
+    margin: 0 auto 30px;
+    object-fit: cover;
+    filter: grayscale(40%); /* чорно-білість */
+}
+
+/* Блоки в лівій панелі */
+.info-block, .contact-info {
+    margin-bottom: 30px;
+}
+
+aside h3 {
+    color: #333;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+aside p, aside li {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Тег виділення тексту */
+mark.lang-highlight {
+    background-color: rgba(85, 85, 85, 0.2);
+    color: #333;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+/* Права панель */
+.right-side {
+    width: 70%;
+    /* Прозорий фон для ефекту паперу */
+    background-color: rgba(230, 230, 230, 0.8);
+    padding: 50px 40px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #2d2d2d;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Заголовки розділів */
+.section-title {
+    color: #666;
+    border-bottom: 1px solid #ccc;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    font-weight: 400;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+/* Елементи досвіду та освіти */
+article.item {
+    margin-bottom: 20px;
+}
+
+article.item h3 {
+    font-size: 18px;
+    color: #444;
+}
+
+.date {
+    color: #888;
+    font-size: 14px;
+    font-style: italic;
+    margin: 4px 0;
+}
+
+/* Навички */
+.skills-tags p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+/* Портфоліо та кнопки */
+nav.portfolio-grid {
+    display: flex;
+    flex-direction: column; /* Кнопки одна під одною */
+    gap: 12px;
+    margin-top: 5px; 
+}
+
+.lrlink {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: rgba(85, 85, 85, 0.8);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 400;
+    transition: all 0.3s ease; /* Ефект плавності */
+}
+
+.lrlink:hover {
+    background-color: rgba(243, 243, 243, 0.9);
+    color: #555;
+    border: 1px solid #555;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transform: translateX(5px); /* зміщення вбік при наведенні */
+}
+
+footer {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0,0,0,0.05);
+    text-align: center;
+    color: #999;
+}
